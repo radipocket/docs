@@ -1,14 +1,24 @@
 {
   "version": 1,
-  "updated": "2026-11-29T06:56:00+09:00",
+  "updated": "2026-11-29T16:37:00+09:00",
   "notices": [
+    {
+      "id": "20261129-review-request-tap",
+      "date": "2026-11-29",
+      "title": "らじぽけを使ってくださって、ありがとうございます",
+      "body": "よければ Google Play で、らじぽけの感想や評価を聞かせてください。いただいた声は、次の版づくりに使います。このお知らせを押すと、評価の画面が開きます。",
+      "action": "review",
+      "minVersionCode": 1105,
+      "maxVersionCode": 0,
+      "until": "2026-12-27"
+    },
     {
       "id": "20261129-review-request",
       "date": "2026-11-29",
       "title": "らじぽけを使ってくださって、ありがとうございます",
       "body": "よければ Google Play で、らじぽけの感想や評価を聞かせてください。いただいた声は、次の版づくりに使います。",
       "minVersionCode": 0,
-      "maxVersionCode": 0,
+      "maxVersionCode": 1104,
       "until": "2026-12-27"
     },
     {
