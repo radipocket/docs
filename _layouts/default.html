@@ -57,7 +57,9 @@
     <![endif]-->
     {% include head-custom.html %}
   </head>
-  <body>
+  <body{% if page.notice %} class="has-notice"{% endif %}>
+    {%- comment -%} いちばん上の帯のお知らせ（RP-434）。front matter に notice を書いたページだけに出る。 {%- endcomment -%}
+    {% if page.notice %}<a class="top-notice" href="{{ page.notice.url }}"><b>{{ page.notice.label }}</b><span>{{ page.notice.text }}</span><i>くわしく見る</i></a>{% endif %}
     <div class="wrapper">
       <header>
         <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>

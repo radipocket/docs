@@ -26,6 +26,20 @@ img.shot{
   border:1px solid #e0e0e0;
   border-radius:8px;
 }
+/* いちばん上の帯のお知らせ（RP-434）。front matter の notice で出す。ページの最初に見える所に置き、
+   押すと説明の節へ。テーマの body の余白（50px・幅 480px 以下は 15px）は .wrapper の側へ移す。 */
+body.has-notice{margin:0;padding-top:0;padding-left:0;padding-right:0}
+body.has-notice .wrapper{padding:50px}
+@media screen and (max-width:480px){body.has-notice .wrapper{padding:15px}}
+.top-notice,.top-notice:hover,.top-notice:focus{
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 14px;
+  padding:16px 20px;background:#00485f;color:#fff;text-decoration:none;line-height:1.5;font-weight:400;
+}
+.top-notice b{font-size:19px;color:#ffd54a}
+.top-notice span{font-size:16px}
+.top-notice i{font-style:normal;font-size:14px;border:1px solid #fff;border-radius:16px;padding:3px 14px}
+.top-notice:hover i,.top-notice:focus i{background:#fff;color:#00485f}
+
 /* 記事の日付と、非公式である旨の注記。本文より控えめに。 */
 .article-meta,.article-note{
   font-size:13px;

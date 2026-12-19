@@ -92,6 +92,12 @@ YouTube（@kuronekofukuyahonpo）に上げた紹介動画を、**押すまで Yo
 - いま置いている場所: トップ（long・feature_full・feature_analysis）・「聴き逃したラジオ番組を、あとから聴くには」（short01）・「Android でラジオ番組を録音する方法」（short03）
 - **新しく公開されたら**: チャンネルの公開の RSS（`https://www.youtube.com/feeds/videos.xml?channel_id=UCVvXm39QMWwSx1ZFV5MDZ6w`）で公開済みか確かめ、その枠の id を入れる（予約中の動画は RSS に出ない）
 
+## いちばん上の帯のお知らせ（RP-434）
+
+ページの front matter に `notice`（`label`・`text`・`url`）を書くと、そのページのいちばん上に帯が出る。
+いまはトップ（`index.md`）だけ。**外すときは `notice` の 4 行を消す**（見た目は `_includes/head-custom.html` の `.top-notice`）。
+`images/news.webp` は見本の絵（番組名・放送局・見出しは実在しない）。本物の番組名や見出しは写さない。
+
 ## 記事を足すとき（articles/）
 
 1. `articles/_template.md` を `articles/<英小文字とハイフンの名前>.md` に写して書く。
