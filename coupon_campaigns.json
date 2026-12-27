@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "campaigns": [
+    {
+      "id": "otoshidama_202701a",
+      "name": "2027 お年玉",
+      "stop": false,
+      "from": "2027-01-01T00:00",
+      "until": "2027-01-07T23:59",
+      "plans": [
+        "free"
+      ],
+      "minDaysSinceInstall": 0,
+      "gift": {
+        "plan": "premium",
+        "duration": "week1",
+        "serial": 240
+      },
+      "title": "らじぽけからお年玉です",
+      "body": "らじぽけをお使いいただき、ありがとうございます。感謝の気持ちとして、プレミアムを1週間お使いいただけるクーポンをお贈りします。\n1月7日までに使い始めてください。",
+      "features": [
+        "auto_record",
+        "alarm",
+        "unlimited_recordings"
+      ]
+    }
+  ]
+}
