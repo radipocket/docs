@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-30T19:32:17+09:00",
+  "updated": "2027-01-01T05:14:29+09:00",
   "notices": [
+    {
+      "id": "20270101-1.39.0-overtime",
+      "date": "2027-01-01",
+      "title": "野球中継の延長も、続けて録れるようになりました",
+      "body": "番組の終わりのあとも、30分〜3時間、続けて録れます（プレミアム）。お気に入りの番組の「この番組の録音設定」から選べます。",
+      "action": "site",
+      "url": "https://kuroneko-fukuya.com/radipoke/changelog/#v1414",
+      "linkText": "この更新をくわしく見る",
+      "minVersionCode": 1414,
+      "maxVersionCode": 0,
+      "until": "2027-01-31"
+    },
     {
       "id": "20261230-official-site",
       "date": "2026-12-30",
