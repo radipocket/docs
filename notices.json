@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updated": "2027-01-01T05:14:29+09:00",
+  "updated": "2027-01-02T04:08:40+09:00",
   "notices": [
+    {
+      "id": "20270102-other-apps",
+      "date": "2027-01-02",
+      "title": "黒猫福家本舗のほかのアプリ",
+      "body": "気になるニュースが、ひとりでに集まるアプリ「AURA」もあります。インストールしなくても、公式サイトでさわって試せます。",
+      "action": "site",
+      "url": "https://kuroneko-fukuya.com/aura/?utm_source=radipoke&utm_medium=app&utm_campaign=other_apps",
+      "minVersionCode": 1424,
+      "maxVersionCode": 0,
+      "until": "2027-01-31"
+    },
     {
       "id": "20270101-1.39.0-overtime",
       "date": "2027-01-01",
