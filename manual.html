@@ -264,7 +264,7 @@ description: らじぽけの使い方です。聴く・録る・印をつける�
       <div class="qa-body">
         <ol>
           <li>設定 →「ラジオで目覚まし」を開く</li>
-          <li>「足す」から、時刻・繰り返し・鳴らすものを決める</li>
+          <li>「足す」から、時刻・流すもの・鳴らす日を決める</li>
         </ol>
         <p>「10分後に鳴らしたい」ときは、同じ画面の「いまから、何分後に鳴らす」の「10分」を押すだけです。</p>
         <p><strong>電波が届かないときは、端末のアラーム音に切り替わります。</strong>→
@@ -404,6 +404,28 @@ description: らじぽけの使い方です。聴く・録る・印をつける�
   <li>気になる番組を長押しして、その場でお気に入りに入れる</li>
 </ul>
 </details>
+
+<h3 id="パノラマ番組表">パノラマ番組表<span class="plan">スタンダード以上</span></h3>
+<p>局を横に並べて、どの局で何を放送しているかを<strong>1枚の表で見わたせる</strong>番組表です。
+   フリーの方も、お一人1回、7日間おためしできます。お金の登録はいりません。終わると、自動で今までの番組表に戻ります。</p>
+<div class="shot-row">
+  <figure><img class="shot" src="manual/img/screen-panorama.webp" alt="パノラマ番組表" loading="lazy">
+    <figcaption>縦が時刻、横が局（局と番組は見本です）</figcaption></figure>
+  <figure><img class="shot" src="manual/img/screen-panorama-card.webp" alt="パノラマ番組表で番組を押したところ" loading="lazy">
+    <figcaption>番組を押すと、聴く・録音予約・お気に入りなどが出ます</figcaption></figure>
+</div>
+<ol>
+  <li>下の「番組表」タブを長押しすると、パノラマ番組表に切り替わる（番組表の上の、虫めがねの左のボタンでも切り替えられます）</li>
+  <li>指で上下・左右に送る。2本の指か、右下の「−」「＋」で、縮めたり広げたりできます</li>
+  <li>番組を押すと、下に小さな面が出る。聴く・録音・お気に入りなどは、ここから</li>
+  <li>「今へ」を押すと、今の時刻に戻る。「一望」を押すと、表をまとめて見わたせます</li>
+</ol>
+<p>局の名前を押すと、その局を左に固定できます（3局まで）。横に送っても、固定した局は残ります。</p>
+<p>今までの番組表に戻すときも、同じように下の「番組表」タブを長押しします。次に開いたときは、最後に使ったほうが出ます。</p>
+<div class="note">
+  <strong>見られるのは、お住まいの地域で聴ける局です。</strong>
+  全国の局は、radiko のエリアフリーの契約がある方だけが見られます。
+</div>
 
 <h3 id="過去の番組を聴く">過去の番組を聴く</h3>
 <p>放送が終わった番組も、<strong>あとから聴けます</strong>。
@@ -964,15 +986,20 @@ description: らじぽけの使い方です。聴く・録る・印をつける�
 <p>指定した時刻に、お気に入りの局か録音した番組で起こします。「いまから、何分後に鳴らす」で、10分後や1時間後に鳴らすこともできます。</p>
 <div class="shot-row">
   <figure><img class="shot" src="manual/img/screen-alarm-edit.webp" alt="目覚ましの設定" loading="lazy">
-    <figcaption>時刻・音量・繰り返し・鳴らすものを決めます</figcaption></figure>
+    <figcaption>時刻・流すもの・鳴らす日・音量を1つの画面で決めます（局と番組は見本です）</figcaption></figure>
   <figure><img class="shot" src="manual/img/screen-alarm.webp" alt="ラジオで目覚まし" loading="lazy">
     <figcaption>次に鳴る日時・何分後に鳴らす・目覚ましの一覧</figcaption></figure>
 </div>
 <ol>
   <li>設定 →「ラジオで目覚まし」を開く</li>
   <li>「入れてある目覚まし」の右の「足す」を押す</li>
-  <li>時刻・音量・繰り返し（毎日／平日／1回／曜日）・鳴らすものを決めて「保存」</li>
+  <li>時刻・流すもの・鳴らす日（毎日／平日／土日／1回／曜日）・音量を決めて「保存する」</li>
 </ol>
+<ul>
+  <li><strong>流すもの</strong> — 「変える」を押すと、お気に入りの局か、録音した番組から選べます。
+      録音は番組ごとにまとまっていて、<strong>「いつも、いちばん新しい回」</strong>を選ぶと、録るたびに新しい回へ入れ替わります。</li>
+  <li><strong>祝日</strong> — 曜日でくり返す目覚ましは、「祝日は」で「鳴らさない」を選ぶと、祝日だけ休みます。</li>
+</ul>
 <div class="note">
   <strong>電波が届かないときは、端末のアラーム音に切り替わります。</strong>
   鳴らない朝がないようにするための仕組みです。
@@ -1092,6 +1119,7 @@ description: らじぽけの使い方です。聴く・録る・印をつける�
   <tr><td>残せる録音</td><td>5件</td><td>10件</td><td>無制限</td></tr>
   <tr><td>再生の速さ</td><td>等倍のみ</td><td>6段階</td><td>6段階</td></tr>
   <tr><td>マーク</td><td>−</td><td>○</td><td>○</td></tr>
+  <tr><td>パノラマ番組表</td><td>7日のおためし（1回）</td><td>○</td><td>○</td></tr>
   <tr><td>自動録音・放送前の回の予約</td><td>−</td><td>−</td><td>○</td></tr>
   <tr><td>頭出し</td><td>−</td><td>−</td><td>○</td></tr>
   <tr><td>ラジオで目覚まし</td><td>−</td><td>−</td><td>○</td></tr>
