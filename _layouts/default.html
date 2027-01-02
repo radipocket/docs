@@ -29,7 +29,8 @@
     {%- assign og_image = page.image | default: site.og_image -%}
     <title>{% if og_title == site.title %}{{ site.title }}{% else %}{{ og_title }} | {{ site.title }}{% endif %}</title>
     <meta name="description" content="{{ og_desc | escape }}">
-    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    {%- assign honke = site.data.honke[page.url] %}
+    <link rel="canonical" href="{% if honke %}{{ honke }}{% else %}{{ page.url | absolute_url }}{% endif %}">
 
     <meta property="og:type" content="{{ page.og_type | default: 'website' }}">
     <meta property="og:site_name" content="{{ site.title | escape }}">

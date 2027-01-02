@@ -1,0 +1,14 @@
+# 本家（新しいサイト https://kuroneko-fukuya.com）の住所。_layouts の canonical が読む。ここに無い頁は、今までどおり自分の住所
+# 2027-01-02 すがわらさん「すぐに実施して」
+"/": "https://kuroneko-fukuya.com/radipoke/about/"
+"/manual.html": "https://kuroneko-fukuya.com/radipoke/manual/"
+"/coupon.html": "https://kuroneko-fukuya.com/radipoke/coupon/"
+"/articles/": "https://kuroneko-fukuya.com/radipoke/articles/"
+"/changelog.html": "https://kuroneko-fukuya.com/radipoke/changelog/"
+"/roadmap.html": "https://kuroneko-fukuya.com/radipoke/roadmap/"
+"/press.html": "https://kuroneko-fukuya.com/radipoke/press/"
+"/test.html": "https://kuroneko-fukuya.com/radipoke/test/"
+"/privacy-policy.html": "https://kuroneko-fukuya.com/radipoke/privacy-policy/"
+"/terms.html": "https://kuroneko-fukuya.com/radipoke/terms/"
+"/articles/catch-up-radio.html": "https://kuroneko-fukuya.com/radipoke/articles/catch-up-radio/"
+"/articles/record-radio-android.html": "https://kuroneko-fukuya.com/radipoke/articles/record-radio-android/"
